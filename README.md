@@ -1,45 +1,69 @@
-Calculator
+# Calculator
 
-A simple calculator application written in Java.
+> A simple calculator application written in Java.
 
-This project was created as a small exercise in Java development, focusing on building a functional calculator while keeping the codebase simple and easy to understand.
+A small project built to practice Java fundamentals and implement basic arithmetic operations from scratch.
 
-Overview
+---
 
-The calculator provides the basic arithmetic operations needed for everyday calculations.
+## Overview
 
-The project is intentionally lightweight and serves as a practical example of building a small Java application from scratch.
+The calculator supports the four basic arithmetic operations:
 
-Features
-Addition
-Subtraction
-Multiplication
-Division
-Basic arithmetic expressions
-Simple and straightforward interface
-Tech Stack
-Technology	Usage
-Java	Application logic
-IntelliJ IDEA	Development environment
-Project Structure
-.
-├── src/
-│   └── ...
-├── .gitignore
-└── Calculator.iml
-Getting Started
-Requirements
-Java Development Kit (JDK)
-An IDE such as IntelliJ IDEA
-Running
+| Operation      | Symbol |
+| -------------- | ------ |
+| Addition       | `+`    |
+| Subtraction    | `-`    |
+| Multiplication | `*`    |
+| Division       | `/`    |
+
+The project is intentionally lightweight and focused on keeping the implementation simple and easy to understand.
+
+## Features
+
+* Basic arithmetic operations
+* Simple calculator interface
+* Java-based implementation
+* Lightweight project structure
+
+## Tech Stack
+
+* **Language:** Java
+* **IDE:** IntelliJ IDEA
+
+## Getting Started
+
+### Requirements
+
+* [Java JDK](https://www.oracle.com/java/technologies/downloads/)
+* An IDE such as IntelliJ IDEA
+
+### Installation
 
 Clone the repository:
 
+```bash
 git clone https://github.com/UrsanGhe/Computer.git
 cd Computer
+```
 
-Open the project in your preferred Java IDE and run the main class.
+Open the project in IntelliJ IDEA and run the application.
 
-Purpose
+## Project Structure
 
-This project is mainly intended as a learning project and a simple demonstration of Java fundamentals.
+```text
+Computer/
+├── src/
+│   └── ...
+├── .gitignore
+├── README.md
+└── Calculator.iml
+```
+
+## Purpose
+
+This project was created as a small Java learning project and as a practical exercise in implementing a functional application from scratch.
+
+---
+
+Made with Java.
